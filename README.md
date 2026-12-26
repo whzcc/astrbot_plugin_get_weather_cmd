@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **本仓库已停止维护。** 消息版与指令版已合并至 [astrbot_plugin_get_weather](https://github.com/whzcc/astrbot_plugin_get_weather)，请迁移至统一插件 v2.0.2 或更新版本。统一版支持 AstrBot 指令、AI 工具调用以及默认关闭的关键词监听。
+>
+> 迁移前请备份插件配置与重要数据，停用旧插件，再安装统一版并按照新 README 配置。请勿同时启用新旧版本。本仓库仅保留历史代码。
+
+---
+
 # 基于和风天气的查询天气插件
 > [!IMPORTANT]
 > 1. 请注意本插件和 [astrbot_plugin_get_weather_msg](https://github.com/whzcc/astrbot_plugin_get_weather_msg) 的不同之处。本插件由指令触发，没有用到 AI 大模型。
